@@ -5,7 +5,7 @@ info:
 
 http:
   method: DELETE
-  url: "{{baseUrl}}/api/ninjas/11"
+  url: "{{baseUrl}}/api/ninjas/{{idCriado}}"
   auth: inherit
 
 settings:

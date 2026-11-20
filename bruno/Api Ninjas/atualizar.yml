@@ -5,7 +5,7 @@ info:
 
 http:
   method: PUT
-  url: "{{baseUrl}}/api/ninjas/11"
+  url: "{{baseUrl}}/api/ninjas/{{idCriado}}"
   body:
     type: json
     data: |-

@@ -1,7 +1,7 @@
 info:
   name: cadastrar
   type: http
-  seq: 4
+  seq: 3
 
 http:
   method: POST
@@ -17,6 +17,12 @@ http:
         "nivelDePoder": 7600
       }
   auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        bru.setVar("idCriado", res.body.id);
 
 settings:
   encodeUrl: true
