@@ -1,3 +1,6 @@
+using ApiNaruto.Data;
+using ApiNaruto.Dtos;
+using ApiNaruto.Models;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -101,5 +104,3 @@ app.MapDelete("/api/ninjas/{id:int}", async (int id, AppDbContext db) =>
 });
 
 app.Run();
-
-record NinjaEntradaDto(string Nome, string Cla, string Aldeia, int Idade, int NivelDePoder);

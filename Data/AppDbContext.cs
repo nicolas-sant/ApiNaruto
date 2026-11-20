@@ -1,4 +1,7 @@
+using ApiNaruto.Models;
 using Microsoft.EntityFrameworkCore;
+
+namespace ApiNaruto.Data;
 
 public class AppDbContext : DbContext
 {
